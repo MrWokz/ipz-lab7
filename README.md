@@ -12,7 +12,7 @@
 
 ## Запуск
 ```powershell
-dotnet run --project Lab07_InheritancePolymorphism
+dotnet run
 ```
 
 ## Результат виконання
